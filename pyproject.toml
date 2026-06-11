@@ -1,0 +1,10 @@
+[project]
+name = "rpclat-probe"
+version = "0.1.0"
+description = "JSON-RPC latency probe for web3 endpoints"
+authors = [{ name = "ata-best" }]
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+rpclat = "src.rpclat:main"
